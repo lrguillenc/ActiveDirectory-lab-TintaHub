@@ -1,0 +1,15 @@
+Nombre,Apellido,LogonName,Departamento,Grupo,Cargo
+Marcos,Ibáñez,marcos.ibanez,IT,GS_IT,Técnico de Soporte
+Laura,Fernández,laura.fernandez,IT,GS_IT,Técnico de Soporte
+Diego,Romero,diego.romero,Desarrollo,GS_Desarrollo,Desarrollador Backend
+Sofía,Navarro,sofia.navarro,Desarrollo,GS_Desarrollo,Desarrolladora Frontend
+Pablo,Martín,pablo.martin,ContenidoComunidad,GS_ContenidoComunidad,Gestor de Comunidad
+Carla,Vega,carla.vega,ContenidoComunidad,GS_ContenidoComunidad,Moderadora de Contenido
+Javier,Ortega,javier.ortega,Marketing,GS_Marketing,Responsable de Marketing
+Nuria,Delgado,nuria.delgado,Marketing,GS_Marketing,Especialista en Redes Sociales
+Andrés,Blanco,andres.blanco,AlianzasInversion,GS_AlianzasInversion,Responsable de Alianzas
+Beatriz,Cano,beatriz.cano,AlianzasInversion,GS_AlianzasInversion,Gestora de Mecenazgo
+Raúl,Molina,raul.molina,AtencionUsuario,GS_AtencionUsuario,Técnico de Soporte al Usuario
+Irene,Santos,irene.santos,AtencionUsuario,GS_AtencionUsuario,Técnica de Soporte al Usuario
+Fernando,Iglesias,fernando.iglesias,Administracion,GS_Administracion,Contable
+Patricia,Reyes,patricia.reyes,Administracion,GS_Administracion,Responsable de RRHH

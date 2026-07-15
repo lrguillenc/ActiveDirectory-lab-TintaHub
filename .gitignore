@@ -1,0 +1,5 @@
+cat > .gitignore << 'EOF'
+Thumbs.db
+.DS_Store
+*.log
+EOF
